@@ -12,8 +12,9 @@
 <meta property="og:description" content="Custom printing on everything from plastics to garments: plastics supplied and printed, DTF and heat press printing, embroidery and event merch for Christchurch clubs, churches, schools and small businesses.">
 <meta property="og:image" content="https://www.pulukamuxcprintservices.co.nz/img/work/dtf-transfers-1920.webp">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" href="img/favicon.png">
-<link rel="apple-touch-icon" href="img/favicon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -597,26 +598,6 @@ footer{background:var(--ink);color:rgba(245,242,236,.6);padding:34px 0 40px;bord
       es.forEach(function(e){if(e.isIntersecting){v.play().catch(function(){});}else{v.pause();}});
     },{threshold:.25}).observe(v);
   });
-
-  var rot=document.querySelector('[data-review-rotator]');
-  if(rot&&!reduced){
-    var revs=[
-      {q:'"Got 40 hoodies done for our youth group and they were back inside the week."',w:'Sione F. · example review'},
-      {q:'"Turned up with a blurry photo of our old logo and they redrew the whole thing."',w:'Mel R. · example review'},
-      {q:'"A dozen shirts for the reunion. Fair price and ready when they said."',w:'Anaru T. · example review'},
-      {q:'"Set-up and per-shirt cost quoted up front, no surprises at pick-up."',w:'Jess P. · example review'}
-    ];
-    var txt=rot.querySelector('.qc-txt'),q=rot.querySelector('.qc-quote'),w=rot.querySelector('.qc-who'),ri=0;
-    setInterval(function(){
-      txt.classList.add('fading');
-      setTimeout(function(){
-        ri=(ri+1)%revs.length;
-        q.textContent=revs[ri].q;
-        w.textContent=revs[ri].w;
-        txt.classList.remove('fading');
-      },400);
-    },6000);
-  }
 
   var els=document.querySelectorAll('.rv:not(.on)');
   if('IntersectionObserver' in window&&!reduced){
